@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <img id="blackswift"
+        src="/Users/huckborden/Desktop/Berklee-FA2026/intro-to-programming/web-day-3/Images/black_swift.jpg">
+
+    <img id="BlueJay" src="/Users/huckborden/Desktop/Berklee-FA2026/intro-to-programming/web-day-3/Images/blue_jay.jpg"
+        width="200">
+
+    <img id="GoldenEagle"
+        src="/Users/huckborden/Desktop/Berklee-FA2026/intro-to-programming/web-day-3/Images/golden_eagle.jpg">
+
+    <br>
+
+    <img id="HummingBird"
+        src="/Users/huckborden/Desktop/Berklee-FA2026/intro-to-programming/web-day-3/Images/humming_bird.jpg">
+
+    <img id="nightingale"
+        src="/Users/huckborden/Desktop/Berklee-FA2026/intro-to-programming/web-day-3/Images/Nightingale.jpg">
+
+    <img id="Pheasant"
+        src="/Users/huckborden/Desktop/Berklee-FA2026/intro-to-programming/web-day-3/Images/Pheasant.jpg">
+
+    <img id="WhipPoorWill"
+        src="/Users/huckborden/Desktop/Berklee-FA2026/intro-to-programming/web-day-3/Images/Whip-poor-will.jpeg">
+
+    <br>
+
+    <button id="CoolButton">Click me :)</button>
+
+    <script>
+        const WhipPoor = document.getElementById("WhipPoorWill");
+
+        function playWhip() {
+            const WhipSound = new Audio("/Users/huckborden/Desktop/Berklee-FA2026/intro-to-programming/web-day-3/Sounds/Whippoorwill-sound.wav");
+            WhipSound.play();
+        }
+        WhipPoor.addEventListener('click', playWhip);
+
+        const pheasant = document.getElementById("Pheasant");
+
+        function playPhea() {
+            const WhipSound = new Audio("/Users/huckborden/Desktop/Berklee-FA2026/intro-to-programming/web-day-3/Sounds/Phasianus_colchicus.ogg");
+            WhipSound.play();
+        }
+        pheasant.addEventListener('click', playPhea);
+
+        const bluejay = document.getElementById("BlueJay");
+
+        function playJay() {
+            const Jay = new Audio("/Users/huckborden/Desktop/Berklee-FA2026/intro-to-programming/web-day-3/Sounds/bluejay.ogg");
+            Jay.play();
+        }
+        bluejay.addEventListener('click', playJay);
+
+        const nightingale = document.getElementById("nightingale");
+
+        function playNight() {
+            const Night = new Audio("/Users/huckborden/Desktop/Berklee-FA2026/intro-to-programming/web-day-3/Sounds/nightingale.ogg");
+            Night.play();
+        }
+        nightingale.addEventListener('click', playNight);
+
+        const goldeneagle = document.getElementById("GoldenEagle");
+
+        function playGold() {
+            const gold = new Audio("/Users/huckborden/Desktop/Berklee-FA2026/intro-to-programming/web-day-3/Sounds/golden_eagle.ogg");
+            gold.play();
+        }
+        goldeneagle.addEventListener('click', playGold);
+
+        const black_swift = document.getElementById("blackswift");
+
+        function playBlack() {
+            const Black = new Audio("/Users/huckborden/Desktop/Berklee-FA2026/intro-to-programming/web-day-3/Sounds/AmericanBlack_swift.mp3");
+            Black.play();
+        }
+        black_swift.addEventListener('click', playBlack);
+
+
+        const HummingBird = document.getElementById("HummingBird");
+
+        function playHum() {
+            const Hum = new Audio("/Users/huckborden/Desktop/Berklee-FA2026/intro-to-programming/web-day-3/Sounds/Calypte_anna_-_Anna's_Hummingbird_XC109651.mp3");
+            Hum.play();
+        }
+        HummingBird.addEventListener('click', playHum);
+
+
+        const CoolButton = document.getElementById("CoolButton");
+
+        function changePageColor() {
+            document.body.style.backgroundColor = 'blue';
+        }
+        CoolButton.addEventListener("click", changePageColor);
+
+
+
+
+
+
+    </script>
+    </script>
+
+
+</body>
+
+</html>

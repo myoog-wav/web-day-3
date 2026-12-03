@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* this is css */
+        body {
+            background-color: gray;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hi :)</h1>
+
+    <button id="CoolButton">Super cool button</button>
+
+    <img id="Ant" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxE-clJtmzVD0JS5FhPUPJGKwjGc9_yMnprm2SqWrW_A&s=10" width="200">
+
+    <script>
+        // this is where javascript goes. 
+
+        // we need the DOM in order to traverse. Querying the DOM. grabing what we wanna change/
+
+        // event listeners. we want if the button to change blue if something happens. a event can be a user clicking something, a button etc etc.
+        // we need a event. we need the function to be called.
+        // we need a event listener to connect them.
+
+        // 7 things. put them into images / sound subfolders. 
+        // ad a button to change the color of the background. 
+        const pi = 3.14;
+        let name = 'Huck';
+
+        function exampleFunction() {
+            alert("JavaScript is working");
+        }
+
+        const CoolButton = document.getElementById("CoolButton");
+
+        // CoolButton.style.backgroundColor = 'blue';
+
+        function changePageColor() {
+            document.body.style.backgroundColor = 'red';
+        }
+        CoolButton.addEventListener("click", changePageColor);
+
+        const picture = document.getElementById("Ant")
+        function playSound() {
+            const Funsound = new Audio("/Users/huckborden/Desktop/Berklee-FA2026/intro-to-programming/web-day-3/sound/whip-poor-will.mp3")
+            Funsound.play();
+        }
+
+        picture.addEventListener('click', playSound());
+
+
+
+        
+    </script>
+</body>
+</html>
